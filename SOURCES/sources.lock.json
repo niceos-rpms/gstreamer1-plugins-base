@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "gst-plugins-base-1.28.0.tar.xz",
+      "gost12": "ebd4878814395d6ee2a22b3568ba96dd78882168ab5c9119ef21370d670beca7",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "gst-plugins-base-1.28.0.tar.xz",
+      "remote_url": "https://gstreamer.freedesktop.org/src/gst-plugins-base/gst-plugins-base-1.28.0.tar.xz",
+      "sha256": "eace79d63bd2edeb2048777ea9f432d8b6e7336e656cbc20da450f6235758b31",
+      "size": 2496900,
+      "token": "https://gstreamer.freedesktop.org/src/gst-plugins-base/gst-plugins-base-1.28.0.tar.xz",
+      "wanted": "gst-plugins-base-1.28.0.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "gstreamer1-plugins-base",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.28.0-1",
+    "name": "gstreamer1-plugins-base",
+    "release": "1",
+    "version": "1.28.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "gstreamer1-plugins-base.spec",
+    "gost12": "01199742c8b07638e2d6af664f8345fbdf5ff2b4c9666e134ccfe17285fe3ab9",
+    "preprocessed_sha256": "3e274d67da1069bc30f7cfca7e9f5dc17137d62c50f9fa9eb4d53c37c1e83a7c",
+    "sha256": "caae0237cd156ada5acd017dbfdd5ba9551e8e8418cf17465adce16f58a0689c"
+  }
+}

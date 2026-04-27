@@ -1,0 +1,120 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:gstreamer1-plugins-base:gstreamer1-plugins-base:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "gcc-c++",
+      "gobject-introspection-devel",
+      "graphene-devel",
+      "gstreamer1-devel >= 1.28.0",
+      "meson >= 0.48.0",
+      "ninja-build",
+      "orc-devel >= 0.4.18",
+      "pkgconfig",
+      "pkgconfig(alsa)",
+      "pkgconfig(egl)",
+      "pkgconfig(epoxy)",
+      "pkgconfig(gbm)",
+      "pkgconfig(gl)",
+      "pkgconfig(glesv2)",
+      "pkgconfig(libdrm)"
+    ],
+    "Provides": [
+      "libgst-plugins1.0 = 1.28.0-1",
+      "libgst-plugins1.0(x86-64) = 1.28.0-1"
+    ],
+    "Requires": [
+      "gobject-introspection(x86-64)",
+      "gstreamer1(x86-64) >= 1.28.0",
+      "gstreamer1-devel(x86-64) >= 1.28.0",
+      "gstreamer1-plugins-base(x86-64) = 1.28.0-1",
+      "gstreamer1-plugins-base-libs(x86-64) = 1.28.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/gstreamer1-plugins-base@1.28.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "0e3ab7c9f90ac85ff814b023c82eca2127fc7c4f6bd82012bddfa6c3ec51f85b",
+  "metadata_format": 2,
+  "package_dir": "gstreamer1-plugins-base",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/gstreamer1-plugins-base.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "gst-plugins-base-1.28.0.tar.xz",
+        "gost12": "ebd4878814395d6ee2a22b3568ba96dd78882168ab5c9119ef21370d670beca7",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "gst-plugins-base-1.28.0.tar.xz",
+        "remote_url": "https://gstreamer.freedesktop.org/src/gst-plugins-base/gst-plugins-base-1.28.0.tar.xz",
+        "sha256": "eace79d63bd2edeb2048777ea9f432d8b6e7336e656cbc20da450f6235758b31",
+        "size": 2496900,
+        "token": "https://gstreamer.freedesktop.org/src/gst-plugins-base/gst-plugins-base-1.28.0.tar.xz",
+        "wanted": "gst-plugins-base-1.28.0.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.28.0-1",
+    "gost12": "01199742c8b07638e2d6af664f8345fbdf5ff2b4c9666e134ccfe17285fe3ab9",
+    "license": "LGPL-2.1-or-later",
+    "name_tag": "gstreamer1-plugins-base",
+    "preprocessed_sha256": "3e274d67da1069bc30f7cfca7e9f5dc17137d62c50f9fa9eb4d53c37c1e83a7c",
+    "release": "1",
+    "sha256": "caae0237cd156ada5acd017dbfdd5ba9551e8e8418cf17465adce16f58a0689c",
+    "summary": "GStreamer base plugins",
+    "url": "https://gstreamer.freedesktop.org/",
+    "version": "1.28.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "gstreamer.freedesktop.org"
+    ]
+  }
+}

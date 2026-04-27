@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://gstreamer.freedesktop.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "gstreamer1-plugins-base",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gstreamer1-plugins-base"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.28.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "caae0237cd156ada5acd017dbfdd5ba9551e8e8418cf17465adce16f58a0689c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0e3ab7c9f90ac85ff814b023c82eca2127fc7c4f6bd82012bddfa6c3ec51f85b"
+        }
+      ],
+      "purl": "pkg:rpm/gstreamer1-plugins-base@1.28.0-1",
+      "type": "library",
+      "version": "1.28.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "eace79d63bd2edeb2048777ea9f432d8b6e7336e656cbc20da450f6235758b31"
+        }
+      ],
+      "name": "gst-plugins-base-1.28.0.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://gstreamer.freedesktop.org/src/gst-plugins-base/gst-plugins-base-1.28.0.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "gst-plugins-base-1.28.0.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://gstreamer.freedesktop.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "gstreamer1-plugins-base",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gstreamer1-plugins-base"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.28.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "caae0237cd156ada5acd017dbfdd5ba9551e8e8418cf17465adce16f58a0689c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0e3ab7c9f90ac85ff814b023c82eca2127fc7c4f6bd82012bddfa6c3ec51f85b"
+        }
+      ],
+      "purl": "pkg:rpm/gstreamer1-plugins-base@1.28.0-1",
+      "type": "library",
+      "version": "1.28.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
